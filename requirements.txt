@@ -6,3 +6,4 @@ jupyter>=1.0
 wordcloud>=1.9
 kagglehub>=0.3
 scipy>=1.11
+scikit-learn>=1.3
